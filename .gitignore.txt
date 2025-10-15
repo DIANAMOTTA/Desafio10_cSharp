@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Aa]ppPackages/
+[Bb]uild[Ll]og.*
+
+# Visual Studio cache files
+*.VC.db
+*.VC.VC.opendb
+
+# Autogerados
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Configurações locais
+*.local.json
